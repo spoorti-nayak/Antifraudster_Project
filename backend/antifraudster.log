@@ -1,0 +1,295 @@
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+"POST /api/auth/register/ HTTP/1.1" 201 651
+"OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+Not Found: /api/auth/token/refresh/
+"POST /api/auth/token/refresh/ HTTP/1.1" 404 4216
+"OPTIONS /api/auth/logout/ HTTP/1.1" 200 0
+Bad Request: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 400 104
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Bad Request: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 400 117
+Bad Request: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 400 117
+Not Found: /
+"GET / HTTP/1.1" 404 2949
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3000
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 366
+"PUT /api/vendor/profile/ HTTP/1.1" 200 440
+"GET /api/vendor/profile/ HTTP/1.1" 200 399
+"GET /api/vendor/profile/ HTTP/1.1" 200 399
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+"POST /api/auth/login/ HTTP/1.1" 200 816
+"POST /api/auth/register/ HTTP/1.1" 201 674
+"GET /api/vendor/profile/ HTTP/1.1" 200 389
+"PUT /api/vendor/profile/ HTTP/1.1" 200 463
+"GET /api/vendor/profile/ HTTP/1.1" 200 422
+"GET /api/vendor/profile/ HTTP/1.1" 200 422
+"POST /api/auth/login/ HTTP/1.1" 200 839
+"GET /api/vendor/profile/ HTTP/1.1" 200 422
+"POST /api/auth/login/ HTTP/1.1" 200 839
+"GET /api/vendor/profile/ HTTP/1.1" 200 422
+"OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+Not Found: /api/auth/token/refresh/
+"POST /api/auth/token/refresh/ HTTP/1.1" 404 4216
+"OPTIONS /api/auth/logout/ HTTP/1.1" 200 0
+Bad Request: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 400 104
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+"POST /api/auth/register/ HTTP/1.1" 201 670
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 385
+"OPTIONS /api/vendor/generate-api-key/ HTTP/1.1" 200 0
+"POST /api/vendor/generate-api-key/ HTTP/1.1" 200 159
+"GET /api/vendor/profile/ HTTP/1.1" 200 385
+"GET /api/vendor/profile/ HTTP/1.1" 200 385
+"PUT /api/vendor/profile/ HTTP/1.1" 200 451
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 422
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+Not Found: /
+"GET / HTTP/1.1" 404 2949
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 410
+C:\Users\spoor\Desktop\anti_fraudster\backend\fraud_detection\urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /api/fraud/model-info/ HTTP/1.1" 200 1353
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3000
+"OPTIONS /api/fraud/analyze/ HTTP/1.1" 200 0
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+"POST /api/auth/register/ HTTP/1.1" 201 663
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 378
+"GET /api/vendor/profile/ HTTP/1.1" 200 378
+"OPTIONS /api/vendor/generate-api-key/ HTTP/1.1" 200 0
+"POST /api/vendor/generate-api-key/ HTTP/1.1" 200 159
+"GET /api/vendor/profile/ HTTP/1.1" 200 378
+"GET /api/vendor/profile/ HTTP/1.1" 200 378
+"OPTIONS /api/fraud/analyze/ HTTP/1.1" 200 0
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"PUT /api/vendor/profile/ HTTP/1.1" 200 476
+"GET /api/vendor/profile/ HTTP/1.1" 200 435
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/vendor/generate-api-key/ HTTP/1.1" 200 159
+"GET /api/vendor/profile/ HTTP/1.1" 200 435
+"GET /api/vendor/profile/ HTTP/1.1" 200 435
+"GET /api/vendor/profile/ HTTP/1.1" 200 435
+"GET /api/vendor/profile/ HTTP/1.1" 200 435
+"OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+Not Found: /api/auth/token/refresh/
+"POST /api/auth/token/refresh/ HTTP/1.1" 404 4216
+"OPTIONS /api/auth/logout/ HTTP/1.1" 200 0
+Bad Request: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 400 104
+"POST /api/auth/register/ HTTP/1.1" 201 673
+"GET /api/vendor/profile/ HTTP/1.1" 200 388
+"GET /api/vendor/profile/ HTTP/1.1" 200 388
+"PUT /api/vendor/profile/ HTTP/1.1" 200 462
+"GET /api/vendor/profile/ HTTP/1.1" 200 421
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"POST /api/fraud/analyze/ HTTP/1.1" 200 198
+"OPTIONS /api/fraud/model-info/ HTTP/1.1" 200 0
+"GET /api/fraud/model-info/ HTTP/1.1" 200 1353
+Unauthorized: /api/fraud/analyze/
+"POST /api/fraud/analyze/ HTTP/1.1" 401 45
+"GET /api/vendor/profile/ HTTP/1.1" 200 446
+"PUT /api/vendor/profile/ HTTP/1.1" 200 487
+"GET /api/vendor/profile/ HTTP/1.1" 200 446
+"GET /api/fraud/model-info/ HTTP/1.1" 200 1353
+"GET /api/fraud/model-info/ HTTP/1.1" 200 1353
+"POST /api/fraud/analyze/ HTTP/1.1" 200 194
+"POST /api/fraud/analyze/ HTTP/1.1" 200 194
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Not Found: /
+"GET / HTTP/1.1" 404 2949
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3000
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Watching for file changes with StatReloader
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+"GET /static/admin/css/login.css HTTP/1.1" 200 951
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+"GET /static/admin/css/base.css HTTP/1.1" 200 22120
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3000
+Watching for file changes with StatReloader
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+"POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+"POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+"GET /admin/ HTTP/1.1" 200 10836
+"GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+"GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+"GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+C:\Users\spoor\Desktop\anti_fraudster - Copy\backend\antifraudster\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Watching for file changes with StatReloader
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Not Found: /api/auth/register/\n
+"GET /api/auth/register/%0A HTTP/1.1" 404 4205
+Method Not Allowed: /api/auth/register/
+"GET /api/auth/register/ HTTP/1.1" 405 40
+"POST /api/auth/register/ HTTP/1.1" 201 680
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+C:\Users\spoor\Desktop\anti_fraudster - Copy\backend\antifraudster\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\spoor\Desktop\anti_fraudster - Copy\backend\antifraudster\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+"POST /api/auth/register/ HTTP/1.1" 201 677
+Watching for file changes with StatReloader
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+C:\Users\spoor\Desktop\anti_fraudster - Copy\backend\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\spoor\Desktop\anti_fraudster - Copy\backend\authentication\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 401 172
+Unauthorized: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 401 172
+"OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+Not Found: /api/auth/token/refresh/
+"POST /api/auth/token/refresh/ HTTP/1.1" 404 4216
+"OPTIONS /api/auth/logout/ HTTP/1.1" 200 0
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 172
+"POST /api/auth/login/ HTTP/1.1" 200 928
+"POST /api/auth/register/ HTTP/1.1" 201 729
+"OPTIONS /api/vendor/profile/ HTTP/1.1" 200 0
+"GET /api/vendor/profile/ HTTP/1.1" 200 380
+"PUT /api/vendor/profile/ HTTP/1.1" 200 454
+"GET /api/vendor/profile/ HTTP/1.1" 200 413
+"GET /api/vendor/profile/ HTTP/1.1" 200 413
+"GET /api/vendor/profile/ HTTP/1.1" 200 413
+"GET /api/vendor/profile/ HTTP/1.1" 200 413
